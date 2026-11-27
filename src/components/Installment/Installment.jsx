@@ -81,12 +81,6 @@ export function Installment() {
               </article>
             ))}
           </div>
-          <div className="installment-cta">
-            <ButtonCalculation
-              text="Оформити розстрочку"
-              formType="installment"
-            />
-          </div>
         </div>
       </div>
       <div className="container installment-banks">
@@ -102,6 +96,12 @@ export function Installment() {
             </li>
           ))}
         </ul>
+        <div className="installment-cta">
+          <ButtonCalculation
+            text="Оформити розстрочку"
+            formType="installment"
+          />
+        </div>
       </div>
     </section>
   );
